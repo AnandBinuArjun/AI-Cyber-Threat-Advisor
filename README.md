@@ -13,7 +13,7 @@
 
 ## 📸 Platform Overview
 
-![Main Dashboard](assets/codex_main_dashboard.png)
+![Main Dashboard](file:///C:/Users/anand/.gemini/antigravity/brain/9caf1256-e392-49a4-a581-83abdbbdb0ac/codex_main_dashboard_1773918451184.png)
 *A high-definition view of the Codex AI analytics dashboard featuring the Neural Risk Gauge and real-time threat detection feed.*
 
 ---
@@ -136,9 +136,9 @@ sequenceDiagram
 ## 🖼️ Screenshots
 
 ````carousel
-![Threat Detail View](assets/codex_threat_analysis_detail.png)
+![Threat Detail View](file:///C:/Users/anand/.gemini/antigravity/brain/9caf1256-e392-49a4-a581-83abdbbdb0ac/codex_threat_analysis_detail_1773918469086.png)
 <!-- slide -->
-![SOC Metrics & Performance](assets/codex_soc_metrics_dashboard.png)
+![SOC Metrics & Performance](file:///C:/Users/anand/.gemini/antigravity/brain/9caf1256-e392-49a4-a581-83abdbbdb0ac/codex_soc_metrics_dashboard_1773918486773.png)
 ````
 
 ---
